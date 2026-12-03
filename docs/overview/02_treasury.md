@@ -8,9 +8,11 @@ sidebar_label: "Treasury"
 
 The Treasury is a key component of the Olympus protocol. The Treasury represents all assets owned and controlled by the protocol.
 
-The primary responsibility of the Treasury is to ensure OHM liquidity on open markets and stabilize OHM with direct market operations in certain situations.
+The primary responsibility of the Treasury is to hold the reserves behind OHM and to provide OHM liquidity on open markets.
 
-The treasury is comprised of reserves and OHM liquidity positions, which are held in the on-chain treasury contract. Olympus employs a streamlined treasury management strategy with reserve assets held as sDAI. RBS and Cooler loans access the sDAI as needed for operations, automatically converting to DAI when called for. In the future, additional modules can be granted access via On Chain Governance.
+The treasury is comprised of reserves and OHM liquidity positions, which are held in the on-chain treasury contract. Reserves are held in stablecoins, including yield-bearing stablecoins, and in Cooler Loans: stablecoins lent to borrowers against gOHM collateral. Governance sets the treasury's major allocations and delegates day-to-day deployment.
+
+**How backing is measured.** Liquid backing is the value of the treasury's liquid assets, excluding any OHM the treasury holds, including OHM inside its liquidity positions. Backed supply is the OHM not held by the protocol: total supply minus the OHM in the treasury and in protocol-owned liquidity. Liquid backing per OHM divides the first by the second. The Treasury Dashboard and the Olympus MCP report these figures live.
 
 :::info
 A full list of Olympus assets is available on the [Olympus Treasury Dashboard](https://app.olympusdao.finance/#/dashboard)
